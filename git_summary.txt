@@ -1,0 +1,16 @@
+daftar branch: 
+cabang-contact, fitur-formula-kontak
+
+daftar commit: 
+f66d1be (HEAD -> main, origin/main, origin/HEAD) gak kebaca
+5e1e8c5 (cabang-contact) reverting
+dd6d551 selesai konflik
+ae3db1e (origin/try) tambah pesan contact.html
+70d4807 (origin/fitur-formula-kontak, fitur-formula-kontak) tambah file contact.html
+
+isi file .gitignore: 
+data-baru
+
+daftar remote reposity: 
+origin  git@github.com:seiawanrizqi9-cyber/training.git (fetch)
+origin  git@github.com:seiawanrizqi9-cyber/training.git (push)
